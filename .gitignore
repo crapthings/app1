@@ -1,0 +1,15 @@
+.next
+node_modules
+.env
+.env.local
+.env*.local
+coverage
+dist
+pnpm-lock.yaml
+*.log
+drizzle/meta
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+DS_Store
